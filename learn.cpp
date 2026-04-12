@@ -5,12 +5,12 @@ using namespace std;
 
 int main() {
   cout << "Do you want to play a game? (y/n): ";
-  string response;
+  char response;
   cin >> response;
   cout << "You entered: " << response << endl;
-  if (response == "y") {
+  if (response == 'y') {
     cout << "Let's play a game!!!" << endl;
-  } else if (response == "n") {
+  } else if (response == 'n') {
     cout << "Next time then..." << endl;
   } else {
     cout << "Invalid input" << endl;
