@@ -1,8 +1,10 @@
 #include <iostream>
 #include <string>
 
+using namespace std;
+
 int main() {
-  std::cout << "What is your name?\n";
+  cout << "What is your name?\n";
   // system("pause");
   return 0;
 }
