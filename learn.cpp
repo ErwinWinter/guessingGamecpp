@@ -1,13 +1,13 @@
 #include <iostream>
 #include <string>
 
-using namespace std;
+// using namespace std;
 
 int main() {
-  cout << "What is your name?\n";
-  string name;
-  cin >> name;
-  cout << name << "\n";
+  std::cout << "What is your name?\n";
+  std::string name;
+  std::cin >> name;
+  std::cout << "Your name is " << name << "." << std::endl;
   // system("pause");
   return 0;
 }
