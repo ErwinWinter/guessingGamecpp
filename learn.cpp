@@ -1,13 +1,19 @@
 #include <iostream>
 #include <string>
 
-// using namespace std;
+using namespace std;
 
 int main() {
-  std::cout << "What is your name?\n";
-  std::string name;
-  std::cin >> name;
-  std::cout << "Your name is " << name << "." << std::endl;
-  // system("pause");
+  cout << "Do you want to play a game? (y/n): ";
+  string response;
+  cin >> response;
+  cout << "You entered: " << response << endl;
+  if (response == "y") {
+    cout << "Let's play a game!!!" << endl;
+  } else if (response == "n") {
+    cout << "Next time then..." << endl;
+  } else {
+    cout << "Invalid input" << endl;
+  }
   return 0;
 }
