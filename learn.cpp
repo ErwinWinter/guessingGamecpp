@@ -8,9 +8,9 @@ int main() {
   string response;
   cin >> response;
   cout << "You entered: " << response << endl;
-  if (response[0] == 'y') {
+  if (tolower(response[0]) == 'y') {
     cout << "Let's play a game!!!" << endl;
-  } else if (response[0] == 'n') {
+  } else if (tolower(response[0]) == 'n') {
     cout << "Next time then..." << endl;
   } else {
     cout << "Invalid input" << endl;
