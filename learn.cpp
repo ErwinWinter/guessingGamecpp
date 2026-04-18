@@ -18,7 +18,7 @@ bool playGame(int guesses) {
 
     cout << "You have " << (guesses - guessCount) << " guesses.\n";
 
-    cout << "Just guess the number: ";
+    cout << "Just guess the number (1&2 digits number only): ";
     int guess;
     cin >> guess;
 
