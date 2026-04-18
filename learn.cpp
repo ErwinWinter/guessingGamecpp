@@ -7,14 +7,31 @@ bool playGame(int guesses) {
   cout << "Playing Game...\n";
 
   int correct = 45;
-  cout << "You have " << guesses << " guesses.\n";
+  int guessCount = 0;
 
-  cout << "Just guess the number: ";
-  int guess;
-  cin >> guess;
+  while (guessCount < guesses) {
 
-  if (guess == correct) {
-    return true;
+    cout << "You have " << (guesses - guessCount) << " guesses.\n";
+
+    cout << "Just guess the number: ";
+    int guess;
+    cin >> guess;
+
+    int range = correct - guess;
+
+    if (range <= 5 && range >= -5) {
+      cout << "It's HOT than.\n";
+    } else if (range <= 10 && range >= -10) {
+      cout << "It's getting CLOSE.\n";
+    } else {
+      cout << "Still far away.\n";
+    }
+
+    if (guess == correct) {
+      return true;
+    }
+
+    guessCount++;
   }
 
   return false;
