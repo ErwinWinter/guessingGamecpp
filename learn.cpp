@@ -1,3 +1,4 @@
+#include <cstdlib>
 #include <iostream>
 #include <string>
 
@@ -6,8 +7,12 @@ using namespace std;
 bool playGame(int guesses) {
   cout << "Playing Game...\n";
 
-  int correct = 45;
+  srand(time(NULL));
+
+  int correct = rand() % 100;
   int guessCount = 0;
+
+  cout << correct << endl;
 
   while (guessCount < guesses) {
 
@@ -19,16 +24,14 @@ bool playGame(int guesses) {
 
     int range = correct - guess;
 
-    if (range <= 5 && range >= -5) {
+    if (guess == correct) {
+      return true;
+    } else if (range <= 5 && range >= -5) {
       cout << "It's HOT than.\n";
     } else if (range <= 10 && range >= -10) {
       cout << "It's getting CLOSE.\n";
     } else {
       cout << "Still far away.\n";
-    }
-
-    if (guess == correct) {
-      return true;
     }
 
     guessCount++;
