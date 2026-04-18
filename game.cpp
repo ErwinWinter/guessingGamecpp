@@ -10,11 +10,10 @@ bool playGame(int guesses) {
   srand(time(NULL));
 
   int correct = rand() % 100;
-  int guessCount = 0;
 
   // cout << correct << endl;
 
-  while (guessCount < guesses) {
+  for (int guessCount = 0; guessCount < guesses; guessCount++) {
 
     cout << "You have " << (guesses - guessCount) << " guesses.\n";
 
@@ -33,8 +32,6 @@ bool playGame(int guesses) {
     } else {
       cout << "Still far away.\n";
     }
-
-    guessCount++;
   }
 
   return false;
