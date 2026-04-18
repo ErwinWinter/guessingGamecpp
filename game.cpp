@@ -12,7 +12,7 @@ bool playGame(int guesses) {
   int correct = rand() % 100;
   int guessCount = 0;
 
-  cout << correct << endl;
+  // cout << correct << endl;
 
   while (guessCount < guesses) {
 
